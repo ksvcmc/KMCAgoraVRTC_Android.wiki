@@ -62,7 +62,7 @@
       ```
     
     3. 修改连麦窗口的位置及大小  
-       修改连麦窗口有以下两张方法:
+       修改连麦窗口有以下两种方法:
        - 可通过setRTCSubScreenRect接口进行设置  
        - 搜索KMCAgoraStreamer类中的setRenderRect方法，修改index为mIdxVideoSub的的参数
           ```java
