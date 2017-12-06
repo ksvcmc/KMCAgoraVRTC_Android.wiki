@@ -36,4 +36,4 @@
    - 魔方连麦SDK封装了声网连麦的功能，SDK本身只提供连麦的相关功能。
    - 如果需要推流、美颜等功能，需要借助其他SDK完成。   
      在demo中，我们将魔方连麦SDK和金山推流SDK集成到一起，共同完成推流 + 连麦的功能。   
-     详情请见[[demo接口说明|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/demo_api]]
+     详情请见[[demo说明|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/demo_api]]
