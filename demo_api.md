@@ -20,12 +20,12 @@ public void stopStream()
 ## 连麦
 1. 开始连麦
 ```java
-public void startRTC()
+public void startRTC(String channel)
 ```
 
 2. 停止连麦
 ```java
-public void stopRTC(String channel)
+public void stopRTC()
 ```
 
 ## 连麦窗口设置
