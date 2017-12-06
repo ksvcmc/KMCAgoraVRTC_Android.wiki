@@ -2,7 +2,7 @@
 
 ## 1. 连麦SDK说明
 
-### 1.1 [[SDK对外接口|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/sdk_api]] 
+### 1.1 [[对外接口|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/sdk_api]] 
 
 ### 1.2 [[数据回调|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/data_callback]] 
 
