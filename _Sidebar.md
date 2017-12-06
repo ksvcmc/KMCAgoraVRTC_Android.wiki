@@ -2,16 +2,13 @@
 
 ## 1. 连麦SDK说明
 
-### 1.1 接口说明
-* [[SDK对外接口|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/sdk_api]] 
+### 1.1 [[SDK对外接口|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/sdk_api]] 
 
-### 1.2 数据回调
-* [[数据回调|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/data_callback]] 
+### 1.2 [[数据回调|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/data_callback]] 
 
-### 1.2 状态回调
-* [[连麦状态回调|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/event]] 
+### 1.3 [[连麦状态回调|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/event]] 
 
-### 1.3 错误码
+### 1.4 错误码
 * [[鉴权错误码|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/auth_error]]  
 * [[第三方错误码|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/agora_error_code]]
 
