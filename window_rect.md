@@ -20,9 +20,22 @@
      */
     public void setRTCSubScreenRect(float left, float top, float width, float height, int mode)
 
-    ```
+  ```
 
-2. 通过以下方法可以设置大窗口显示的图像内容
+2. camera窗口的尺寸和位置可以通过以下方法设置
+
+  ```java  
+    /**
+     * set camera screen rect when rtc connected
+     * @param left 0~1 default value 0.f
+     * @param top 0~1 default value 0.f
+     * @param width 0~1 default value 1.f
+     * @param height 0~1 default value 1.f
+     * @param mode scaling mode
+     */
+    public void setRTCMainScreenRect(float left, float top, float width, float height, int mode)
+  ```
+3. 通过以下方法可以设置大窗口显示的图像内容
 
   ```java
 
@@ -39,9 +52,7 @@
     public void setRTCMainScreen(int mainScreenType)
    ```
 
-## 自定义窗口大小
-   
-   如果默认的大小窗口的显示模式不能满足需求，可以修改KMCAgoraStreamer来自定义窗口的位置和大小。
+## demo中连麦窗口融合方法说明
    
    1. 图像融合方法  
       连麦时本地和remote图像使用金山推流SDK的[[ImgTexMixer|http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/filter/imgtex/ImgTexMixer.html]]进行融合，显示(预览)在一个GLSurfaceView内。   
@@ -53,7 +64,6 @@
           that is, the higher sink pin index frame shown in top of lower ones
   
    2. 修改camera窗口的位置及大小   
-      搜索KMCAgoraStreamer类中的setRenderRect方法，修改index为mIdxCamera的的参数
       ```java
       //mImgTexMixer融合后数据送去编码
       mImgTexMixer.setRenderRect(mIdxCamera, top, left, width, height, 1.0f);
@@ -62,9 +72,6 @@
       ```
     
     3. 修改连麦窗口的位置及大小  
-       修改连麦窗口有以下两种方法:
-       - 可通过setRTCSubScreenRect接口进行设置  
-       - 搜索KMCAgoraStreamer类中的setRenderRect方法，修改index为mIdxVideoSub的的参数
           ```java
           //mImgTexMixer融合后数据送去编码
           mImgTexMixer.setRenderRect(mIdxVideoSub, top, left, width, height, 1.0f);
