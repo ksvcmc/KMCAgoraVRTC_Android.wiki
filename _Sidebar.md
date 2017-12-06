@@ -3,8 +3,10 @@
 ## 1. 连麦SDK说明
 
 ### 1.1 接口说明
-
 * [[SDK对外接口|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/sdk_api]] 
+
+### 1.2 数据回调
+* [[数据回调|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/data_callback]] 
 
 ### 1.2 状态回调
 * [[连麦状态回调|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/event]] 
