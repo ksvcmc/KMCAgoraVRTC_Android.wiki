@@ -103,5 +103,22 @@ void registerEventListener(KMCAgoraEventListener listener)
 MediaManager getMediaManager()
 ```
 
-本sdk只封装了连麦相关的功能，可结合金山云推流sdk使用，完成音视频的合成、推流等操作。  
-demo工程给出了魔方视频连麦 + 金山云推流的示例， 封装了KMCAgoraStreamer类和KMCAgoraVRTCClient类，具体可参考demo代码。
+11. 允许/禁止往网络发送本地音频流
+```java
+/**
+  * 允许/禁止往网络发送本地音频流
+  * 该方法不影响录音状态，并没有禁用麦克风
+  * @param mute true 允许, false 禁止
+  */
+void muteLocalAudioStream(boolean mute)
+```
+
+12. 允许/禁止播放远端用户的音频流
+```java
+/**
+  * 允许/禁止播放远端用户的音频流，即对所有远端用户进行静音与否
+  * 该方法不影响音频数据流的接收，只是不播放音频流
+  * @param mute true 静音
+  */
+void muteAllRemoteAudioStreams(boolean mute)
+```
