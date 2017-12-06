@@ -1,0 +1,81 @@
+# demo接口说明
+在demo中，我们将魔方连麦SDK和金山推流SDK集成到一起，共同完成推流 + 连麦的功能。   
+
+实现思路为:  
+以金山推流SDK为主体，将连麦功能封装为推流的一个模块[[KMCAgoraVRTCClient|https://github.com/ksvcmc/KMCAgoraVRTC_Android/blob/master/demo/src/main/java/com/ksyun/mc/AgoraVRTCDemo/kit/KMCAgoraVRTCClient.java]]，然后通过[[KMCAgoraStreamer|https://github.com/ksvcmc/KMCAgoraVRTC_Android/blob/master/demo/src/main/java/com/ksyun/mc/AgoraVRTCDemo/kit/KMCAgoraStreamer.java]]完成与其他模块的配合。   
+
+因此，demo功能包含推流SDK的全部功能 + 连麦功能。
+
+## 推流
+1. 开始推流 
+```java
+public void startStream()
+```
+
+2. 停止推流
+```java
+public void stopStream()
+```
+
+## 连麦
+1. 开始连麦
+```java
+public void startRTC()
+```
+
+2. 停止连麦
+```java
+public void stopRTC(String channel)
+```
+
+## 连麦窗口设置
+两人视频连麦时，demo默认为大小窗口的形式展示画面。  
+  其中，大窗口为GLSurfaceView的大小。
+
+1. 小窗口的位置和大小可以通过以下方法设置
+
+  ```java
+
+     /**
+     * the sub screen position
+     * must be set before registerRTC
+     *
+     * @param width  0~1 default value 0.35f
+     * @param height 0~1 default value 0.3f
+     * @param left   0~1 default value 0.65f
+     * @param top    0~1 default value 0.f
+     * @param mode   scaling mode
+     */
+    public void setRTCSubScreenRect(float left, float top, float width, float height, int mode)
+
+  ```
+
+2. camera窗口的尺寸和位置可以通过以下方法设置
+
+  ```java  
+    /**
+     * set camera screen rect when rtc connected
+     * @param left 0~1 default value 0.f
+     * @param top 0~1 default value 0.f
+     * @param width 0~1 default value 1.f
+     * @param height 0~1 default value 1.f
+     * @param mode scaling mode
+     */
+    public void setRTCMainScreenRect(float left, float top, float width, float height, int mode)
+  ```
+3. 通过以下方法可以设置大窗口显示的图像内容
+
+  ```java
+
+    //大窗口为camera图像
+    public static final int RTC_MAIN_SCREEN_CAMERA = 1;
+    //大窗口为连麦图像
+    public static final int RTC_MAIN_SCREEN_REMOTE = 2;
+
+      /**
+     * set rtc main Screen
+     *
+     * @param mainScreenType
+     */
+    public void setRTCMainScreen(int mainScreenType)
+   ```
