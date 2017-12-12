@@ -12,10 +12,10 @@
      * the sub screen position
      * must be set before registerRTC
      *
-     * @param width  0~1 default value 0.35f
-     * @param height 0~1 default value 0.3f
-     * @param left   0~1 default value 0.65f
-     * @param top    0~1 default value 0.f
+     * @param width  width for frame from this pin to show, should be 0~1, default value 0.35f
+     * @param height height for frame from this pin to show, should be 0~1, default value 0.3f
+     * @param left   left position for left top of frame from this pin, should be 0~1, default value 0.65f
+     * @param top    top position for left top of frame from this pin, should be 0~1, defualt value 0.f
      * @param mode   scaling mode
      */
     public void setRTCSubScreenRect(float left, float top, float width, float height, int mode)
@@ -27,10 +27,10 @@
   ```java  
     /**
      * set camera screen rect when rtc connected
-     * @param left 0~1 default value 0.f
-     * @param top 0~1 default value 0.f
-     * @param width 0~1 default value 1.f
-     * @param height 0~1 default value 1.f
+     * @param left left position for left top of frame from this pin, should be 0~1, default value 0.f
+     * @param top top position for left top of frame from this pin, should be 0~1, default value 0.f
+     * @param width width for frame from this pin to show, should be 0~1, default value 1.f
+     * @param height height for frame from this pin to show, should be 0~1, default value 1.f
      * @param mode scaling mode
      */
     public void setRTCMainScreenRect(float left, float top, float width, float height, int mode)
