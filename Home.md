@@ -13,7 +13,7 @@
        }
        
        dependencies {
-        compile 'com.ksyun.mc:KMCAgoraVRTC:1.0.1'
+        compile 'com.ksyun.mc:KMCAgoraVRTC:1.0.6'
        }
     ```
 
