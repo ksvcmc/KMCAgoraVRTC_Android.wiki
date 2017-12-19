@@ -1,4 +1,4 @@
-第三方（声网）错误码
+## 第三方（声网）错误码
 
 |错误代码|	值|	描述|
 |------------------|:----------:|-------------------|
@@ -53,3 +53,22 @@
 |ERR_ADM_INIT_LOOPBACK|	1022	|音频设备模块：初始化loopback设备错误。|
 |ERR_ADM_START_LOOPBACK|	1023	|音频设备模块：启动loopback设备错误。|
 |摄像头没有使用权限。	|1501|	视频设备模块:摄像头没有使用权限。|
+
+
+## 警告代码
+|警告代码	|值	|描述|
+|------------------|:----------:|-------------------|
+|WARN_INVALID_VIEW	|8	|指定的 view 无效，使用视频功能时需要指定 view，如果 view 尚未指定，则返回该警告。|
+|WARN_INIT_VIDEO	|16	|初始化视频功能失败。|
+|WARN_PENDING	|20	|请求处于待定状态。一般是由于某个模块还没准备好，请求被延迟处理。|
+|WARN_NO_AVAILABLE_CHANNEL	|103	|没有可用的频道资源。可能是因为服务端没法分配频道资源。|
+|WARN_LOOKUP_CHANNEL_TIMEOUT	|104	|查找频道超时。在加入频道时 SDK 先要查找指定的频道，出现该警告一般是因为网络太差，连接不到服务器。|
+|WARN_LOOKUP_CHANNEL_REJECTED	|105	|查找频道请求被服务器拒绝。服务器可能没有办法处理这个请求或请求是非法的。|
+|WARN_OPEN_CHANNEL_TIMEOUT	|106	|打开频道超时。查找到指定频道后，SDK 接着打开该频道，超时一般是因为网络太差，连接不到服务器。|
+|WARN_OPEN_CHANNEL_REJECTED	|107	|打开频道请求被服务器拒绝。服务器可能没有办法处理该请求或该请求是非法的。|
+|WARN_ADM_RUNTIME_PLAYOUT_WARNING	|1014	|音频设备模块: 运行时播放设备出现警告。|
+|WARN_ADM_RUNTIME_RECORDING_WARNING	|1016	|音频设备模块: 运行时录音设备出现警告。|
+|WARN_ADM_RECORD_AUDIO_SILENCE	|1019	|音频设备模块: 没有采集到有效的声音数据。|
+|WARN_ADM_PLAYOUT_MALFUNCTION	|1020	|音频设备模块: 播放设备出现故障。|
+|WARN_ADM_RECORD_MALFUNCTION	|1021	|音频设备模块: 录制设备出现故障。|
+|WARN_ADM_HOWLING	|1051	|音频设备模块：检测到啸叫。|
