@@ -14,6 +14,7 @@
 
 ## 2. Demo说明
 * [[demo功能|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/demo_api]]
+* [[权限|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/permission]]
 * [[连麦窗口设置|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/window_rect]]
 
 ## 3. [[接入说明|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/token_apply]]
