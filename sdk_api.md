@@ -1,6 +1,6 @@
 # SDK对外接口(KMCAgoraVRTC)说明
 1. 鉴权   
-本sdk使用简单，初次使用需要在魔方服务后台申请token，用于客户鉴权，使用下面的接口鉴权
+本sdk使用简单，初次使用需要在[魔方服务后台](https://kmc.console.ksyun.com/)申请token，用于客户鉴权，使用下面的接口鉴权
 ```java
 /**
   * @token 
