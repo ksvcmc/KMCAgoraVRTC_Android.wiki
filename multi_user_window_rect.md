@@ -1,4 +1,4 @@
-# 多人连麦
+# 多人连麦窗口显示
 ## 1. 图像融合方法  
       连麦时本地和remote图像使用金山推流SDK的[[ImgTexMixer|http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/filter/imgtex/ImgTexMixer.html]]进行融合，显示(预览)在一个GLSurfaceView内。   
    
