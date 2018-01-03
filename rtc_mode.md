@@ -1,5 +1,6 @@
 ### 连麦显示模式
-demo中定义了两个不同的连麦窗口显示模式:
+当连麦人数只有两人时，demo中呈现了两张窗口的显示模式：
+
 ```java
     //画中画(大小窗口)模式
     public static final int RTC_DEFAULT_MODE = 0;
