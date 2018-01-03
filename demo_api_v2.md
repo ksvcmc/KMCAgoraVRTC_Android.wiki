@@ -11,6 +11,9 @@
 多人连麦对应的kit类:
   [[KMCMultiUserRTCClient|https://github.com/ksvcmc/KMCAgoraVRTC_Android/blob/master/demo/src/main/java/com/ksyun/mc/AgoraVRTCDemo/kit/KMCMultiUserRTCClient.java]]和[[KMCMultiUserRTCStreamer |https://github.com/ksvcmc/KMCAgoraVRTC_Android/blob/master/demo/src/main/java/com/ksyun/mc/AgoraVRTCDemo/kit/KMCMultiUserRTCStreamer.java]]。
 
+注：事实上，对于两人连麦的场景，多人连麦kit类基本覆盖两人连麦kit类的功能。  
+不同之处是，当前版本(v2.0.0)多人连麦kit类只支持竖屏连麦，而两人连麦kit类横竖屏都支持。  
+
 # 2. kit类接口
 ## 推流
 1. 开始推流 
