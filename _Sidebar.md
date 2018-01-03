@@ -15,6 +15,8 @@
 ## 2. Demo说明
 * [[多人视频连麦|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/demo_api_v2]]
 * [[两人视频连麦|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/demo_api]]
+   * 画中画模式
+   * PK模式
 * [[连麦窗口设置|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/window_rect]]
 
 ## 3. [[接入说明|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/token_apply]]
