@@ -1,12 +1,13 @@
 ### 连麦显示模式
 demo中定义了两个不同的连麦窗口显示模式:
 ```java
+    //画中画(大小窗口)模式
     public static final int RTC_DEFAULT_MODE = 0;
+    //1:1 PK模式
     public static final int RTC_PK_MODE = 1;
 ```
-其中RTC_DEFAULT_MODE为画中画(大小窗口)模式，RTC_PK_MODE为PK模式。
 
-在调用startRTC接口时，可以这样写，根据mRTCMode的值在不同模式间切换:
+在调用startRTC接口时，可根据mRTCMode的值在不同模式间切换:
 ```java
     private void startRTC() {
         if (!isNetworkConnectionAvailable(this)) {
