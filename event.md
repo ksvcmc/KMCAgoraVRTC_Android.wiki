@@ -28,59 +28,76 @@ public interface KMCAgoraEventListener {
 demo中示例在KMCAgoraStreamer类中，
 
 ```java
-mRTCClient.registerEventListener(new KMCAgoraEventListener() {
+mStreamer.registerAgoraEventListener(new KMCAgoraEventListener() {
             @Override
             public void onEvent(int event, Object... data) {
                 switch (event) {
                     case KMCAgoraEventListener.USER_JOINED: {
-                        mRTCClient.startReceiveRemoteData();
+                        int uid = (int) data[0];
+                        Log.d(TAG, "用户 " + uid + " 加入频道");
                         break;
                     }
 
                     case KMCAgoraEventListener.JOIN_CHANNEL_RESULT: {
                         boolean success = (Boolean) data[0];
-                        mRTCClient.startReceiveRemoteData();
-                        break;
-                    }
-
-                    case KMCAgoraEventListener.FIRST_FRAME_DECODED: {
-                        //收到辅播数据后，设置辅播画面为大窗口
-                        setAudioMode(mHeadSetPlugged ? AudioManager.MODE_IN_COMMUNICATION :
-                                AudioManager.MODE_NORMAL);
-                        mIsRemoteConnected = true;
-                        updateRTCConnect(mRTCMainScreen);
-                        Log.d(TAG, "onFirstRemoteVideoDecoded " + Arrays.toString(data));
-                        break;
-                    }
-
-                    case KMCAgoraEventListener.LEAVE_CHANNEL: {
-                        // temporarily only one remote stream supported, so reset uid here
-                        mIsRemoteConnected = false;
-                        mRTCClient.stopReceiveRemoteData();
-                        updateRTCConnect(RTC_MAIN_SCREEN_CAMERA);
-                        if(!mIsCalling) {
-                            if ((mIsRecording || mIsFileRecording) &&
-                                    !mAudioCapture.isRecordingState()) {
-                                mAudioCapture.start();
-                            }
+                        if (success) {
+                            Log.d(TAG, "加入频道成功");
+                            makeToast("加入频道成功");
                         }
                         break;
                     }
 
+                    case KMCAgoraEventListener.FIRST_FRAME_DECODED: {
+                        break;
+                    }
+
+                    case KMCAgoraEventListener.LEAVE_CHANNEL: {
+                        Log.d(TAG, "退出频道");
+                        break;
+                    }
+
                     case KMCAgoraEventListener.USER_OFFLINE: {
-                        //辅播断开后，设置主播画面为大窗口
-                        mIsRemoteConnected = false;
-                        updateRTCConnect(RTC_MAIN_SCREEN_CAMERA);
+                        int uid = (int) data[0];
+                        Log.d(TAG, "用户 " + uid + " 离开频道");
                         break;
                     }
 
                     case KMCAgoraEventListener.ERROR: {
                         int errorCode = (Integer) data[0];
-                        if (errorCode == AgoraErrorCode.ERR_INVALID_APP_ID) {
-                            Log.e(TAG, "invalid app id");
+
+                        switch (errorCode) {
+                            case AgoraErrorCode.ERR_INVALID_APP_ID:
+                                makeToast("错误的app id");
+                                stopRTC();
+                                break;
+
+                            case AgoraErrorCode.ERR_GET_VALID_CHANNEL_KEY:
+                                makeToast("获取channel key失败");
+                                stopRTC();
+                                break;
+
+                            case AgoraErrorCode.ERR_INVALID_ARGUMENT:
+                                Log.d(TAG, "调用api参数错误");
+                                stopRTC();
+                                break;
+
+                            case AgoraErrorCode.ERR_NOT_READY:
+                                makeToast("未初始化完成");
+                                stopRTC();
+                                break;
+
+                            case AgoraErrorCode.ERR_REFUSED:
+                                makeToast("不能发起通话，可能是处于另外一个通话中未退出，或者创建频道失败");
+                                stopRTC();
+                                break;
+
+                            default:
+                                Log.d(TAG, "错误码 " + errorCode);
                         }
+
                     }
                 }
+
             }
         });
 ```
