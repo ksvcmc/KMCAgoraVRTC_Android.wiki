@@ -32,7 +32,7 @@
 ## 2. 运行环境  
     支持的CPU架构：armv7, arm64, x86
 
-## 3. 权限
+## 3. 应用权限
    在AndroidManifest.xml文件中申请相应权限
 
    ```
