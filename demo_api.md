@@ -30,10 +30,8 @@ public void stopRTC()
 ```
 
 ## 连麦窗口设置
-  两人视频连麦时，demo默认为大小窗口(画中画)的形式展示画面。  
-  其中，大窗口为GLSurfaceView的大小。
-
-1. 小窗口的位置和大小可以通过以下方法设置
+### 窗口设置方法说明
+   1. 小窗口的位置和大小可以通过以下方法设置
 
   ```java
 
@@ -51,7 +49,7 @@ public void stopRTC()
 
   ```
 
-2. camera窗口的尺寸和位置可以通过以下方法设置
+   2. camera窗口的尺寸和位置可以通过以下方法设置
 
   ```java  
     /**
@@ -64,7 +62,8 @@ public void stopRTC()
      */
     public void setRTCMainScreenRect(float left, float top, float width, float height, int mode)
   ```
-3. 通过以下方法可以设置大窗口显示的图像内容
+
+  3. 通过以下方法可以设置大窗口显示的图像内容
 
   ```java
 
