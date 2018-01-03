@@ -14,7 +14,7 @@
 
 ## 2. Demo说明
 
-* [[连麦kit类|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/demo_api_v2]]
+* [[连麦kit类说明|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/demo_api_v2]]
 
 * 两人连麦窗口设置
 
