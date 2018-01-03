@@ -13,8 +13,11 @@
 * [[第三方错误码|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/agora_error_code]]
 
 ## 2. Demo说明
+
 * [[连麦kit类|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/demo_api_v2]]
+
 * 两人视频连麦模式
+
    * [[画中画模式|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/rtc_mode]]
    * [[PK模式|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/rtc_mode]]
 
