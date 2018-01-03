@@ -15,7 +15,7 @@ public void setDataCallback(KMCAgoraVRTCCallback callback)
   * @format 视频参数
   * @pts 时间戳
   */
-void onReceiveRemoteVideoFrame(ByteBuffer buffer, VideoFormat format, long pts)
+void onReceiveRemoteVideoFrame(int uid, ByteBuffer buffer, VideoFormat format, long pts)
 ```
 
 ### 2. 本地音频数据回调
@@ -26,7 +26,7 @@ void onReceiveRemoteVideoFrame(ByteBuffer buffer, VideoFormat format, long pts)
   * @format 音频参数
   * @pts 时间戳
   */
-void onReceiveLocalAudioFrame(ByteBuffer buffer, AudioFormat format, long pts)
+void onReceiveLocalAudioFrame(int uid, ByteBuffer buffer, AudioFormat format, long pts)
 ```
 
 
@@ -38,4 +38,4 @@ void onReceiveLocalAudioFrame(ByteBuffer buffer, AudioFormat format, long pts)
   * @format 音频参数
   * @pts 时间戳
   */
-void onReceiveRemoteAudioFrame(ByteBuffer buffer, AudioFormat format, long pts) 
+void onReceiveRemoteAudioFrame(int uid, ByteBuffer buffer, AudioFormat format, long pts) 
