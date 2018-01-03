@@ -13,7 +13,8 @@
 * [[第三方错误码|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/agora_error_code]]
 
 ## 2. Demo说明
-* [[两人连麦|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/demo_api]]
+* [[多人视频连麦|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/demo_api]]
+* [[两人视频连麦|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/demo_api]]
 * [[连麦窗口设置|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/window_rect]]
 
 ## 3. [[接入说明|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/token_apply]]
