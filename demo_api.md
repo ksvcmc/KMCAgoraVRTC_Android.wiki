@@ -30,4 +30,53 @@ public void stopRTC()
 ```
 
 ## 连麦窗口设置
-详情见[[连麦窗口设置|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/window_rect]]
+  两人视频连麦时，demo默认为大小窗口(画中画)的形式展示画面。  
+  其中，大窗口为GLSurfaceView的大小。
+
+1. 小窗口的位置和大小可以通过以下方法设置
+
+  ```java
+
+     /**
+     * the sub screen position
+     * must be set before registerRTC
+     *
+     * @param width  width for frame from this pin to show, should be 0~1, default value 0.35f
+     * @param height height for frame from this pin to show, should be 0~1, default value 0.3f
+     * @param left   left position for left top of frame from this pin, should be 0~1, default value 0.65f
+     * @param top    top position for left top of frame from this pin, should be 0~1, defualt value 0.f
+     * @param mode   scaling mode
+     */
+    public void setRTCSubScreenRect(float left, float top, float width, float height, int mode)
+
+  ```
+
+2. camera窗口的尺寸和位置可以通过以下方法设置
+
+  ```java  
+    /**
+     * set camera screen rect when rtc connected
+     * @param left left position for left top of frame from this pin, should be 0~1, default value 0.f
+     * @param top top position for left top of frame from this pin, should be 0~1, default value 0.f
+     * @param width width for frame from this pin to show, should be 0~1, default value 1.f
+     * @param height height for frame from this pin to show, should be 0~1, default value 1.f
+     * @param mode scaling mode
+     */
+    public void setRTCMainScreenRect(float left, float top, float width, float height, int mode)
+  ```
+3. 通过以下方法可以设置大窗口显示的图像内容
+
+  ```java
+
+    //大窗口为camera图像
+    public static final int RTC_MAIN_SCREEN_CAMERA = 1;
+    //大窗口为连麦图像
+    public static final int RTC_MAIN_SCREEN_REMOTE = 2;
+
+      /**
+     * set rtc main Screen
+     *
+     * @param mainScreenType
+     */
+    public void setRTCMainScreen(int mainScreenType)
+   ```
