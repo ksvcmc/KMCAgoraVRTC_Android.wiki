@@ -2,7 +2,7 @@
 在demo中，我们将魔方连麦SDK和金山推流SDK集成到一起，共同完成推流 + 连麦的功能。   
 
 实现思路为:  
-以金山推流SDK为主体，将连麦功能封装为推流的一个模块[[KMCAgoraVRTCClient|https://github.com/ksvcmc/KMCAgoraVRTC_Android/blob/master/demo/src/main/java/com/ksyun/mc/AgoraVRTCDemo/kit/KMCAgoraVRTCClient.java]]，然后通过[[KMCAgoraStreamer|https://github.com/ksvcmc/KMCAgoraVRTC_Android/blob/master/demo/src/main/java/com/ksyun/mc/AgoraVRTCDemo/kit/KMCAgoraStreamer.java]]完成与其他模块的配合。   
+以金山推流SDK为主体，将连麦功能封装为推流的一个模块[[KMCMultiUserRTCClient|https://github.com/ksvcmc/KMCAgoraVRTC_Android/blob/master/demo/src/main/java/com/ksyun/mc/AgoraVRTCDemo/kit/KMCMultiUserRTCClient.java]]，然后通过[[KMCMultiUserRTCStreamer |https://github.com/ksvcmc/KMCAgoraVRTC_Android/blob/master/demo/src/main/java/com/ksyun/mc/AgoraVRTCDemo/kit/KMCMultiUserRTCStreamer.java]]完成与其他模块的配合。   
 
 因此，demo功能包含推流SDK的全部功能 + 连麦功能。   
 并且，demo内连麦功能和推流功能互不影响, 可独立的控制。
@@ -29,10 +29,20 @@ public void startRTC(String channel)
 public void stopRTC()
 ```
 
-## 连麦窗口设置
-# 连麦窗口大小设置
+## 背景图设置
+```java
+//设置背景图的显示区域
+public void setBgPictureRect(float x, float y, float w, float h,
+                                 float alpha, int mode)
 
-## 默认模式
+//显示背景图
+public void showBgPicture(Bitmap bitmap)
+
+//隐藏背景图
+public void hideBgPicture()
+```
+
+## 两人连麦窗口设置
   两人视频连麦时，demo默认为大小窗口的形式展示画面。  
   其中，大窗口为GLSurfaceView的大小。
 
@@ -66,4 +76,26 @@ public void stopRTC()
      * @param mode scaling mode
      */
     public void setRTCMainScreenRect(float left, float top, float width, float height, int mode)
+  ```
+
+3. 通过以下方法可以设置大窗口显示的图像内容
+
+  ```java
+
+    //大窗口为camera图像
+    public static final int RTC_MAIN_SCREEN_CAMERA = 1;
+    //大窗口为连麦图像
+    public static final int RTC_MAIN_SCREEN_REMOTE = 2;
+
+      /**
+     * set rtc main Screen
+     *
+     * @param mainScreenType
+     */
+    public void setRTCMainScreen(int mainScreenType)
+   ```
+
+4. 切换窗口
+  ```java
+     public void switchMainScreen() 
   ```
