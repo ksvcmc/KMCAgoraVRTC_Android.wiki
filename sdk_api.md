@@ -122,3 +122,8 @@ void muteLocalAudioStream(boolean mute)
   */
 void muteAllRemoteAudioStreams(boolean mute)
 ```
+
+13. 设置声网log路径
+```java
+public void setAgoraLogPath(String path)
+```
