@@ -16,9 +16,10 @@
 
 * [[连麦kit类|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/demo_api_v2]]
 
-* 两人视频连麦模式
+* 两人视频窗口设置
 
    * [[画中画模式|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/rtc_mode]]
    * [[PK模式|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/rtc_mode]]
+* [[背景图设置|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/demo_api_v2#%E8%83%8C%E6%99%AF%E5%9B%BE%E8%AE%BE%E7%BD%AE]]
 
 ## 3. [[接入说明|https://github.com/ksvcmc/KMCAgoraVRTC_Android/wiki/token_apply]]
