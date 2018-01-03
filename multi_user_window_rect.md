@@ -1,4 +1,7 @@
 # 多人连麦窗口显示
+多人连麦效果图如下:  
+![v2.0_demo](https://raw.githubusercontent.com/wiki/ksvcmc/KMCAgoraVRTC_Android/image/v2.0.png)
+
 ## 1. 图像融合方法  
       连麦时本地和remote图像使用金山推流SDK的[[ImgTexMixer|http://ksvc.github.io/KSYStreamer_Android/docs/reference/com/ksyun/media/streamer/filter/imgtex/ImgTexMixer.html]]进行融合，显示(预览)在一个GLSurfaceView内。   
    
@@ -105,4 +108,4 @@
     由于demo中只支持4人连麦，需要app开发者在业务层控制房间内人数  
 
 ## 4. 自定义
-    如需支持4人以上连麦，或者自定义多人连麦窗口显示方式，可自行修改[[KMCMultiUserRTCStreamer |https://github.com/ksvcmc/KMCAgoraVRTC_Android/blob/master/demo/src/main/java/com/ksyun/mc/AgoraVRTCDemo/kit/KMCMultiUserRTCStreamer.java]]
+    如需支持4人以上连麦，或者自定义多人连麦窗口显示方式，可自行修改[[KMCMultiUserRTCStreamer|https://github.com/ksvcmc/KMCAgoraVRTC_Android/blob/master/demo/src/main/java/com/ksyun/mc/AgoraVRTCDemo/kit/KMCMultiUserRTCStreamer.java]]
