@@ -127,3 +127,22 @@ void muteAllRemoteAudioStreams(boolean mute)
 ```java
 public void setAgoraLogPath(String path)
 ```
+
+14. 开启或关闭日志
+```java
+   /**
+     * enable stat module or not
+     * the stat module is enabled by default
+     * @param enable
+     */
+    public void enableStat(boolean enable)
+```
+
+15. 设置log回调
+```java
+    /**
+     * set the log listener
+     * @param listener
+     */
+    public void setLogListener(OnLogEventListener listener)
+```
