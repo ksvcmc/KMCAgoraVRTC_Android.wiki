@@ -4,8 +4,8 @@
 引入目标库, 将libs目录下的库文件引入到目标工程中并添加依赖。
 
 可参考下述配置方式（以Android Studio为例）：
- +  推荐直接使用gradle方式集成：
-  
+ +  推荐直接使用gradle方式集成：   
+    下面以1.0.6版本为例进行说明，版本号可替换为需要依赖的[版本](https://dl.bintray.com/ksvcmc/KMCAgoraRTC/com/ksyun/mc/KMCAgoraVRTC/)：
     ```
        allprojects {
          repositories {
