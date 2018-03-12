@@ -75,7 +75,8 @@ void onReceiveLocalAudioFrame(ByteBuffer buffer, AudioFormat format, long pts)
 void onReceiveRemoteAudioFrame(ByteBuffer buffer, AudioFormat format, long pts) 
 ```
 
-8. 设置视频profile
+8. 设置[视频profile](https://docs.agora.io/cn/1.14/product/Video/API%20Reference/communication_android_video?platform=Android)
+
 ```java
 /**
   * @profile 视频pfile
