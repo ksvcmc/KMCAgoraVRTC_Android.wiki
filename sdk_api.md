@@ -75,7 +75,9 @@ void onReceiveLocalAudioFrame(ByteBuffer buffer, AudioFormat format, long pts)
 void onReceiveRemoteAudioFrame(ByteBuffer buffer, AudioFormat format, long pts) 
 ```
 
-8. 设置[视频profile](https://docs.agora.io/cn/1.14/product/Video/API%20Reference/communication_android_video?platform=Android)
+8. 设置连麦的视频属性  
+   该方法设置连麦时视频编码属性（Profile）。每个属性对应一套视频参数，如分辨率、帧率、码率等。  
+   声网支持的profile，请查询[声网文档](https://docs.agora.io/cn/1.14/product/Video/API%20Reference/communication_android_video?platform=Android)
 
 ```java
 /**
